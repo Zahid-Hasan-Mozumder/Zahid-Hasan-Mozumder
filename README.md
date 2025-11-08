@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hey, I’m <span style="color:#00b894;">Zahid Hasan Mozumder</span></h1>
 
 <p align="center">
-  <em>🌍 Junior Software Engineer | 💻 Full-Stack Developer | 🧠 AI Enthusiast | 🏆 Competitive Programmer</em>
+  <em>🌍 Software Engineer | 💻 Full-Stack Developer | 🧠 AI Enthusiast | 🏆 Competitive Programmer</em>
 </p>
 
 ---
@@ -11,7 +11,7 @@
 Once upon a time, a curious boy discovered the magic of problem-solving through C programs on an old laptop.  
 Fast forward a few years — that same curiosity grew into a **passion for technology, algorithms, and building things that matter.**
 
-Today, I’m **Zahid Hasan Mozumder**, a **Junior Software Engineer** who loves blending creativity and logic to craft meaningful software experiences.
+Today, I’m **Zahid Hasan Mozumder**, a **Software Engineer** who loves blending creativity and logic to craft meaningful software experiences.
 
 I’ve built RESTful APIs, streamlined integrations for products, orders, and payments, and designed modular database systems using modern technologies like **NestJS**, **Spring Boot**, **PostgreSQL**, and **MongoDB**.  
 I’ve also explored secure systems with **JWT**, **OAuth2**, and **Stripe**, and handled real-time communication with **WebSockets** and **Socket.io**.
