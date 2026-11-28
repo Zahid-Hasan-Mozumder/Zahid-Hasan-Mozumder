@@ -25,7 +25,12 @@
 
 <br/>
 
-<img align="left" src="./assets/avatar.png" width="240" hspace="20" vspace="25" alt="Zahid Avatar" />
+<table width="100%">
+<tr>
+<td width="30%" align="center" valign="middle">
+  <img src="./assets/avatar.png" width="100%" alt="Zahid Avatar" />
+</td>
+<td width="70%" valign="middle">
 
 ### Hey, I'm Zahid! 👋
 ---
@@ -33,9 +38,15 @@ Once upon a time, a curious kid discovered the magic of problem-solving through 
 
 Today, I'm a **Software Engineer** specializing in **Backend Engineering, Distributed Systems, Microservices, and AI**. I focus on building high-performance APIs, event-driven architectures, and intelligent applications using **LLMs, RAG, and AI Agents** - turning complex challenges into reliable, scalable products.
 
-<br clear="left"/>
+</td>
+</tr>
+</table>
 
-<img align="right" src="./assets/current-focus.gif" width="240" hspace="20" vspace="45" alt="What am I into?" />
+<br/>
+
+<table width="100%">
+<tr>
+<td width="70%" valign="middle">
 
 ### What am I into?
 ---
@@ -47,7 +58,14 @@ I also actively build and experiment with **AI-powered applications using LLMs, 
 
 [IEEE ICCIT Publication](https://ieeexplore.ieee.org/document/11022351) • [Technical Blog](https://blogs.zahidhasanmozumder.com) • [Projects](https://github.com/Zahid-Hasan-Mozumder?tab=repositories)
 
-<br clear="right"/>
+</td>
+<td width="30%" align="center" valign="middle">
+  <img src="./assets/current-focus.gif" width="100%" alt="What am I into?" />
+</td>
+</tr>
+</table>
+
+<br/>
 
 
 ### Moments Worth Sharing
