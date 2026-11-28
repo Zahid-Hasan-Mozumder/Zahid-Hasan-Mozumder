@@ -25,12 +25,12 @@
 
 <br/>
 
-<table width="100%">
+<table width="100%" style="border: none; border-collapse: collapse;">
 <tr>
-<td width="30%" align="center" valign="middle">
+<td width="30%" align="center" valign="middle" style="border: none;">
   <img src="./assets/avatar.png" width="100%" alt="Zahid Avatar" />
 </td>
-<td width="70%" valign="middle">
+<td width="70%" valign="middle" style="border: none;">
 
 ### Hey, I'm Zahid! 👋
 ---
@@ -44,9 +44,9 @@ Today, I'm a **Software Engineer** specializing in **Backend Engineering, Distri
 
 <br/>
 
-<table width="100%">
+<table width="100%" style="border: none; border-collapse: collapse;">
 <tr>
-<td width="70%" valign="middle">
+<td width="70%" valign="middle" style="border: none;">
 
 ### What am I into?
 ---
@@ -59,7 +59,7 @@ I also actively build and experiment with **AI-powered applications using LLMs, 
 [IEEE ICCIT Publication](https://ieeexplore.ieee.org/document/11022351) • [Technical Blog](https://blogs.zahidhasanmozumder.com) • [Projects](https://github.com/Zahid-Hasan-Mozumder?tab=repositories)
 
 </td>
-<td width="30%" align="center" valign="middle">
+<td width="30%" align="center" valign="middle" style="border: none;">
   <img src="./assets/current-focus.gif" width="100%" alt="What am I into?" />
 </td>
 </tr>
