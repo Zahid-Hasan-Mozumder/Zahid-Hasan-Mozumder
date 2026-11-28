@@ -25,7 +25,7 @@
 
 <br/>
 
-<img align="left" src="./assets/avatar.png" width="400" hspace="30" alt="Zahid Avatar" />
+<img align="left" src="./assets/avatar.png" width="240" hspace="20" vspace="25" alt="Zahid Avatar" />
 
 ### Hey, I'm Zahid! 👋
 ---
@@ -35,7 +35,7 @@ Today, I'm a **Software Engineer** specializing in **Backend Engineering, Distri
 
 <br clear="left"/>
 
-<img align="right" src="./assets/current-focus.gif" width="400" hspace="30" alt="What am I into?" />
+<img align="right" src="./assets/current-focus.gif" width="240" hspace="20" vspace="45" alt="What am I into?" />
 
 ### What am I into?
 ---
