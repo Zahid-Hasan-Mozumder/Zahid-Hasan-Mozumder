@@ -1,125 +1,215 @@
-<h1 align="center">👋 Hey, I’m <span style="color:#00b894;">Zahid Hasan Mozumder</span></h1>
-
-<p align="center">
-  <em>🌍 Software Engineer | 💻 Full-Stack Developer | 🧠 AI Enthusiast | 🏆 Competitive Programmer</em>
-</p>
-
----
-
-### 🌱 A Little About My Journey
-
-Once upon a time, a curious boy discovered the magic of problem-solving through C programs on an old laptop.  
-Fast forward a few years — that same curiosity grew into a **passion for technology, algorithms, and building things that matter.**
-
-Today, I’m **Zahid Hasan Mozumder**, a **Software Engineer** who loves blending creativity and logic to craft meaningful software experiences.
-
-I’ve built RESTful APIs, streamlined integrations for products, orders, and payments, and designed modular database systems using modern technologies like **NestJS**, **Spring Boot**, **PostgreSQL**, and **MongoDB**.  
-I’ve also explored secure systems with **JWT**, **OAuth2**, and **Stripe**, and handled real-time communication with **WebSockets** and **Socket.io**.
-
-Before this chapter, I honed my frontend skills — bringing life to web interfaces with **React**, **Bootstrap**, and **TypeScript**.  
-And before that, I shared my love for coding as a **Programming Trainer**, guiding university freshmen to think logically and fall in love with problem-solving.  
-
----
-
-### 🎓 Education & Curiosity
-
-I graduated in **Computer Science and Engineering** from **Green University of Bangladesh**,  
-where I didn’t just study — I competed, built, researched, and kept asking *why* until I found *how*.
-
-I even co-authored a paper titled  
-> *"Optimizing Carboxymethyl Cellulose (CMC) Production: A Metaheuristic Algorithm Approach"*  
-presented at **IEEE ICCIT 2024** 🔬  
-([DOI: 10.1109/ICCIT64611.2024.11022351](http://doi.org/10.1109/ICCIT64611.2024.11022351))
-
----
-
-### ⚙️ What I Love to Build
-
-Every project I build tells a story — of logic, creativity, and impact.
-
-- 💬 **goChat** — A real-time chat application with one-to-one and group messaging, powered by **React**, **Spring Boot**, and **WebSockets** (secured with JWT & OAuth2).  
-- 🌍 **Disaster Management System** — A role-based web app that helps volunteers and donors collaborate efficiently.  
-- 🛒 **FashiON** — A modern e-commerce frontend focusing on responsiveness, speed, and user experience.
-
-Each of these projects taught me something — from scalable backend design to pixel-perfect UI —  
-and reminded me that great software is both **art and engineering**.
-
----
-
-### 💡 My Toolbox
+<!--
+  GitHub Profile README
+  Author: Md. Zahid Hasan Mozumder
+  Theme: Dark Engineering / Terminal Inspired
+-->
 
 <div align="center">
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/180320cffc25f4ed1bbdfd33d4db3a66eeeeb358/topics/cpp/cpp.png" title="C++"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="Java"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="JavaScript"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React"/></code>
-<code><img height="30" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NestJS.svg/1242px-NestJS.svg.png?20221211225055" title="NestJS"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="Spring Boot"/></code>
-<code><img height="30" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SQLite370.svg/573px-SQLite370.svg.png?20140602232932" title="SQLite"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" title="MongoDB"/></code>
-<code><img height="30" src="https://cdn.brandfetch.io/idIq_kF0rb/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1667565307270" title="Cypress"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git"/></code>
-<code><img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub"/></code>
+
+<!-- HERO BANNER -->
+<img src="./assets/github-banner.png" width="100%" alt="Zahid Hasan Mozumder - Software Engineer"/>
+
+<br/>
+
+
+### Software Engineer · Backend Engineering · AI · Distributed Systems
+
+<p>
+  <a href="https://zahidhasanmozumder.com">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/zahid-hasan-mozumder">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://blogs.zahidhasanmozumder.com">Blogs</a> &nbsp;·&nbsp;
+  <a href="mailto:hello@zahidhasanmozumder.com">Email</a>
+</p>
+
 </div>
 
-I believe in **writing code that speaks clearly**,  
-**systems that scale smoothly**,  
-and **designs that feel effortless**.
+<br/>
+
+<img align="left" src="./assets/avatar.png" width="400" hspace="30" alt="Zahid Avatar" />
+
+### Hey, I'm Zahid! 👋
+---
+Once upon a time, a curious kid discovered the magic of problem-solving through C programs on an old laptop. Fast forward a few years, that curiosity evolved into a passion for **Competitive Programming, Data Structures & Algorithms, and System Design**. With **2,500+ problems solved, 2 ACM ICPC Regional appearances**, and multiple programming contest achievements, I have spent years learning to think critically, solve efficiently, and understand what happens under the hood.
+
+Today, I'm a **Software Engineer** passionate about building scalable and intelligent software solutions. I specialize in **Backend Engineering, Distributed Systems, Microservices, and AI**, with a focus on high-performance APIs, event-driven architectures, and AI-powered applications using **LLMs, RAG, and AI Agents**. I love turning complex engineering challenges into reliable, scalable products. For me, great engineering isn't just about making things work, it's about making them work exceptionally well.
+
+<br clear="left"/>
+
+<img align="right" src="./assets/current-focus.gif" width="400" hspace="30" alt="What am I into?" />
+
+### What am I into?
+---
+Beyond writing code, I'm deeply **interested in distributed systems, scalable backend architectures, system design, and AI engineering**. I enjoy understanding how systems work under the hood, designing high-throughput APIs, optimizing database internals, caching, and message brokers, and building reliable tools that solve complex engineering problems. I'm comfortable architecting across both **cloud-native Linux** and **microservice** environments.
+
+In 2024, my metaheuristic optimization research on **Carboxymethyl Cellulose (CMC) Production** was published at the **27th IEEE International Conference on Computer and Information Technology (ICCIT)** ( [publication](https://ieeexplore.ieee.org/document/11022351) ).
+
+I also actively build and experiment with **AI-powered applications using LLMs, RAG, and autonomous AI Agents**, alongside full-stack SaaS platforms. When I'm not shipping products, I write deep-dive technical articles on backend performance and system capacity ( [read blog](https://blogs.zahidhasanmozumder.com) ).
+
+[IEEE ICCIT Publication](https://ieeexplore.ieee.org/document/11022351) • [Technical Blog](https://blogs.zahidhasanmozumder.com) • [Projects](https://github.com/Zahid-Hasan-Mozumder?tab=repositories)
+
+<br clear="right"/>
+
+
+### Moments Worth Sharing
+---
+
+<table width="100%" border="1" style="border-collapse: collapse; border: 1px solid #30363d;">
+  <thead>
+    <tr style="background-color: #161b22;">
+      <th align="left" width="22%" style="border: 1px solid #30363d; padding: 10px 14px;">Category</th>
+      <th align="left" width="33%" style="border: 1px solid #30363d; padding: 10px 14px;">Event / Platform</th>
+      <th align="left" width="45%" style="border: 1px solid #30363d; padding: 10px 14px;">Recognition & Highlights</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>🏆 Programming Contests</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>GUB IDPC 2023 & 2024</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">🥇 <b>Champion</b> (Individual, 2023) &nbsp;·&nbsp; 🥉 <b>2nd Runner-Up</b> (Team, 2024)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>🌐 ICPC Regionals</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>ACM ICPC Dhaka Regional</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">💻 <b>2x Regionalist</b> (2022, 2024)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>🚩 National Contests</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>NCPC, IUPCs & Hackathons</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">💻 <b>1x NCPC</b> &nbsp;·&nbsp; <b>9x IUPC</b> &nbsp;·&nbsp; <b>3x Hackathon</b></td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>⚡ Online Judges</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>Codeforces & CodeChef</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">⭐ <b>Specialist</b> (1492, 100+ Contests) &nbsp;·&nbsp; 🍰 <b>4★ Coder</b> (1834, 40+ Contests)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>🧠 Problem Solving</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>Algorithmic Archives</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">🎯 <b>2,500+ Problems Solved</b> across major competitive programming platforms</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>📄 Research</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>IEEE ICCIT 2024</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">🔬 Published paper on <i>Metaheuristic Optimization in CMC Production</i> (<a href="https://ieeexplore.ieee.org/document/11022351">IEEE Xplore</a>)</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>🎓 Academic Honors</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;"><b>Green University of Bangladesh</b></td>
+      <td style="border: 1px solid #30363d; padding: 10px 14px;">🏅 <b>3x Vice Chancellor's Award</b> (Fall '20, Summer '21, Fall '21) &nbsp;·&nbsp; 🏅 <b>Dean's Award</b> (Spring '21)</td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
+<div style="border-left: 3px solid #2f81f7; padding: 8px 16px; margin: 16px 0; background-color: transparent;">
+  <p style="color: #2f81f7; font-weight: 600; margin: 0 0 8px 0; display: flex; align-items: center; gap: 6px;">
+    <svg style="fill: #2f81f7;" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>
+    Note
+  </p>
+  <p style="margin: 0; line-height: 1.6;">
+    I've always been <b>curious</b> about how things work <b>under the hood</b>. That curiosity is what pulled me into <b>backend engineering and distributed systems</b>. Every system has a <b>bottleneck</b>, and optimizing it is like <b>solving a puzzle</b>. I spend a lot of my <b>free time</b> digging into architectures, testing AI ideas and <b>building small tools</b> along the way. Some of them are <b>useful</b>, some are just <b>for fun</b>, but I <b>learn something new</b> from every one of them.
+  </p>
+</div>
 
 ---
 
-### 🏆 My Adventures in Competitive Programming
+<h3 align="center">Experties</h3>
 
-My coding story wouldn’t be complete without the thrill of problem-solving and contests —  
-where logic meets creativity under pressure ⚡
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚙️ Backend & Distributed Systems</h3>
+      <ul>
+        <li><b>TypeScript</b>, <b>JavaScript</b>, <b>Python</b>, <b>Java</b> & <b>C/C++</b></li>
+        <li>Frameworks: <b>Node.js</b>, <b>NestJS</b>, <b>Express.js</b>, <b>Spring Boot</b>, <b>FastAPI</b></li>
+        <li>API design: <b>RESTful APIs</b>, <b>gRPC</b>, <b>GraphQL</b>, <b>WebSockets</b></li>
+        <li>Messaging & queues: <b>Apache Kafka</b>, <b>RabbitMQ</b>, <b>BullMQ</b></li>
+        <li>Databases: <b>PostgreSQL</b>, <b>MongoDB</b>, <b>MySQL</b>, <b>Redis</b>, <b>Elasticsearch</b></li>
+        <li>ORMs & query builders: <b>Prisma</b>, <b>Drizzle</b>, <b>Mongoose</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🤖 AI Engineering & Algorithms</h3>
+      <ul>
+        <li>LLM orchestration: <b>OpenAI</b>, <b>Anthropic</b>, <b>LangChain</b>, <b>Hugging Face</b></li>
+        <li>Vector search & RAG pipelines: <b>ChromaDB</b>, <b>Autonomous AI Agents</b></li>
+        <li>Deep learning & ML: <b>PyTorch</b>, <b>TensorFlow</b>, <b>Random Forest</b></li>
+        <li>Metaheuristic optimization: <b>Particle Swarm (PSO)</b>, <b>Sine Cosine (SCA)</b></li>
+        <li>Competitive programming: <b>2,500+ algorithmic problems solved</b></li>
+        <li><b>Data Structures</b>, <b>Graph Theory</b>, <b>Dynamic Programming</b> & <b>System Design</b></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎨 Frontend, SaaS & Integrations</h3>
+      <ul>
+        <li>Web frameworks: <b>React</b>, <b>Next.js</b>, <b>Redux</b>, <b>HTML5</b> & <b>CSS3</b></li>
+        <li>UI systems: <b>Tailwind CSS</b>, <b>Shadcn/UI</b>, <b>Bootstrap</b></li>
+        <li>Payments & billing: <b>Stripe</b>, <b>Lemon Squeezy</b></li>
+        <li>E-commerce & ERP: <b>Shopify APIs</b>, <b>Amazon SP-API</b>, <b>NetSuite</b></li>
+        <li>CRM & automation: <b>HubSpot</b>, <b>Twilio</b>, <b>Routific</b>, <b>WordPress</b></li>
+        <li>Analytics & attribution: <b>Google Tag Manager (GTM)</b>, <b>SEO & GEO</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">☁️ Cloud, DevOps & Infrastructure</h3>
+      <ul>
+        <li>Cloud platforms: <b>AWS (EC2, S3, Lambda, Lightsail, Route 53)</b>, <b>DigitalOcean</b></li>
+        <li>Deployment & CI/CD: <b>Docker</b>, <b>GitHub Actions</b>, <b>Render</b>, <b>Netlify</b></li>
+        <li>Web servers & networking: <b>Nginx (Reverse Proxy)</b>, <b>SSL/TLS Automation</b></li>
+        <li>Microservices architecture & high-availability event workflows</li>
+        <li><b>Linux (Ubuntu, Debian)</b> & cloud-native server administration</li>
+        <li>Tools: <b>Git</b>, <b>GitHub</b>, <b>Postman</b>, <b>VS Code</b>, <b>Agentic IDEs</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-- 🥇 **Champion – GUB IDPC 2023**  
-- 🥉 **2nd Runner Up – GUB IDPC 2024**  
-- 💻 **2x ACM ICPC Dhaka Regionalist**
-- 💻 **1x NCPC - 9x IUPC - 3x Hackathon Participant**  
-- ⭐ 100+ Codeforces contests (Max rating: 1492 – *Specialist*)  
-- 🍰 40+ CodeChef contests (Max rating: 1834 – *4★ Coder*)
+<br/>
 
 ---
 
-### 💻 My Competitive Programming Profiles
+<h3 align="center">Competitive Programming Profiles</h3>
+
+Competitive programming has been the foundation of my engineering mindset, teaching me how to break down complex problems, think algorithmically, and optimize under strict constraints. Over the years, I've solved **2,500+ problems** and competed across major online judges - feel free to check out my profiles and submissions below!
 
 <div align="center">
-  <a href="https://www.hackerrank.com/madCoder51"><img alt="HackerRank" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/240px-HackerRank_Icon-1000px.png"/></a>
-  <a href="https://www.codechef.com/users/madcoder51"><img alt="CodeChef" width="40px" src="https://avatars1.githubusercontent.com/u/11960354?s=460&v=4"/></a>
-  <a href="https://codeforces.com/profile/negativeDelta"><img alt="Codeforces" width="40px" src="https://play-lh.googleusercontent.com/zaldniLc2XTBhNlCDR4hcD5bcRYHZ56_lO0yA2Qu-cADShy1_HDWrICSvv0EPTX79WY=rw"/></a>
-  <a href="https://atcoder.jp/users/zahid_hm"><img alt="AtCoder" width="40px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOKfQMWgupGFJsJbrlHLt3oea4hmgg6Qq-g&s"/></a>
-  <a href="https://vjudge.net/user/zahid_hm"><img alt="VJudge" width="40px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJLxdP0idphxUvaRU_FPnvjeUbUC1vMHDJ2g&s"/></a>
-  <a href="https://lightoj.com/user/zahid_hm"><img alt="LightOJ" width="40px" src="https://lightoj.com/loj-og-image.png"/></a>
-  <a href="https://cses.fi/user/129982"><img alt="CSES" width="40px" src="https://cses.fi/logo.png?1"/></a>
-  <a href="https://toph.co/u/zahid_hm"><img alt="Toph" width="40px" src="https://static.toph.co/images/logo.png"/></a>
+  <a href="https://codeforces.com/profile/negativeDelta"><img alt="Codeforces" width="42px" hspace="8" src="https://play-lh.googleusercontent.com/zaldniLc2XTBhNlCDR4hcD5bcRYHZ56_lO0yA2Qu-cADShy1_HDWrICSvv0EPTX79WY=rw"/></a>
+  <a href="https://www.codechef.com/users/madcoder51"><img alt="CodeChef" width="42px" hspace="8" src="https://avatars1.githubusercontent.com/u/11960354?s=460&v=4"/></a>
+  <a href="https://atcoder.jp/users/zahid_hm"><img alt="AtCoder" width="42px" hspace="8" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOKfQMWgupGFJsJbrlHLt3oea4hmgg6Qq-g&s"/></a>
+  <a href="https://www.hackerrank.com/madCoder51"><img alt="HackerRank" width="42px" hspace="8" src="https://upload.wikimedia.org/wikipedia/commons/4/40/HackerRank_Icon-1000px.png"/></a>
+  <a href="https://vjudge.net/user/zahid_hm"><img alt="VJudge" width="42px" hspace="8" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJLxdP0idphxUvaRU_FPnvjeUbUC1vMHDJ2g&s"/></a>
+  <a href="https://lightoj.com/user/zahid_hm"><img alt="LightOJ" width="42px" hspace="8" src="https://lightoj.com/loj-og-image.png"/></a>
+  <a href="https://cses.fi/user/129982"><img alt="CSES" width="42px" hspace="8" src="https://cses.fi/logo.png?1"/></a>
+  <a href="https://toph.co/u/zahid_hm"><img alt="Toph" width="42px" hspace="8" src="https://static.toph.co/images/logo.png"/></a>
 </div>
 
----
-
-### 🌍 Let’s Connect!
-
-<p align="center">
-  <a href="mailto:jahidhasanmozumder@gmail.com"><img width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" /></a>
-  <a href="https://www.linkedin.com/in/zahid-hasan-mozumder-516a27200/"><img width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" /></a>
-  <a href="https://web.facebook.com/zahidhasanmozumder/"><img width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" /></a>
-  <a href="https://www.instagram.com/zahidhasanmozumder/"><img width="35px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" /></a>
-</p>
+<br/>
 
 ---
+<h3 align="center">Let's Connect</h3>
 
-### 📊 A Peek Into My GitHub World
+I'm always interested in connecting with engineers, discussing interesting technical challenges, collaborating on projects, and exploring opportunities to build impactful software. Whether it is full stack development, backend engineering, system design, AI, or distributed systems - let's connect!
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zahid-Hasan-Mozumder&show_icons=true&theme=radical" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zahid-Hasan-Mozumder&layout=compact&theme=radical" height="150"/>
-</p>
+<div align="center">
+  <a href="https://zahidhasanmozumder.com"><img alt="Website" width="42px" hspace="8" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png"/></a>
+  <a href="https://www.linkedin.com/in/zahid-hasan-mozumder"><img alt="LinkedIn" width="42px" hspace="8" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png"/></a>
+  <a href="https://www.instagram.com/zahidhasanmozumder"><img alt="Instagram" width="42px" hspace="8" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"/></a>
+</div>
 
----
+<br/>
 
-<p align="center">
-✨ *Life is mysterious so wait for the miracles coming towards you* ✨  
-</p>
+
+<br/><br/>
+
+<div align="center">
+
+**"Life is mysterious so wait for the miracles coming towards you."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:123B65&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
