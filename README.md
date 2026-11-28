@@ -191,7 +191,7 @@ Competitive programming has been the foundation of my engineering mindset, teach
 I'm always interested in connecting with engineers, discussing interesting technical challenges, collaborating on projects, and exploring opportunities to build impactful software. Whether it is full stack development, backend engineering, system design, AI, or distributed systems - let's connect!
 
 <div align="center">
-  <a href="https://zahidhasanmozumder.com"><img alt="Website" width="42px" hspace="8" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png"/></a>
+  <a href="https://zahidhasanmozumder.com"><img alt="Website" width="42px" hspace="8" src="https://api.iconify.design/mdi/web.svg?color=%230A66C2&width=42"/></a>
   <a href="https://www.linkedin.com/in/zahid-hasan-mozumder"><img alt="LinkedIn" width="42px" hspace="8" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png"/></a>
   <a href="https://www.instagram.com/zahidhasanmozumder"><img alt="Instagram" width="42px" hspace="8" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"/></a>
 </div>
